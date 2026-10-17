@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10/17 台北・一支手機的魔法夜｜中華網紅協會 × 大樹教育</title>
+<meta name="description" content="10/17 台北零基礎學 AI 課全紀錄：現場一人一句寫成的歌、歌詞、提示詞、影片、簡報與海鮮鍋之夜。">
+<meta property="og:title" content="10/17 台北・一支手機的魔法夜">
+<meta property="og:description" content="觀念一改變，世界就改變。今晚發生的所有美好，都在這一頁。">
+<meta property="og:image" content="assets/event2.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500;700;900&family=Noto+Serif+TC:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f6f0e4; --paper2:#ede4d2; --card:#fffaf0;
+  --ink:#1d1a16; --ink2:#4a443b; --line:#d8cbb3;
+  --red:#b93a26; --gold:#a97a2c; --night:#16130f;
+  --serif:"Noto Serif TC","Songti TC",serif;
+  --sans:"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
+  --w:1120px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--paper:#15120e;--paper2:#1d1914;--card:#211c16;--ink:#f1e9da;--ink2:#c9bda7;--line:#3b3329;--red:#e0674f;--gold:#d6a85a}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--serif);font-size:21px;line-height:1.85;color:var(--ink);background:var(--paper);
+  background-image:radial-gradient(circle at 15% 10%,rgba(169,122,44,.08),transparent 40%),radial-gradient(circle at 85% 60%,rgba(185,58,38,.06),transparent 45%)}
+img{max-width:100%;display:block}
+a{color:var(--red)}
+h1,h2,h3,h4,.sans{font-family:var(--sans)}
+.wrap{max-width:var(--w);margin:0 auto;padding:0 28px}
+
+/* nav */
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--paper) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px 26px;align-items:center;overflow-x:auto;white-space:nowrap;padding-top:12px;padding-bottom:12px}
+nav a{font-family:var(--sans);font-size:20px;font-weight:700;color:var(--ink2);text-decoration:none}
+nav a:hover{color:var(--red)}
+nav .brand{color:var(--red);margin-right:auto;font-weight:900}
+
+/* hero */
+.hero{position:relative;padding:72px 0 56px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:48px;align-items:center}
+.kicker{display:inline-block;font-family:var(--sans);font-size:20px;font-weight:700;letter-spacing:.12em;color:var(--red);border:2px solid var(--red);padding:4px 16px;border-radius:999px}
+.hero h1{font-size:clamp(46px,6.4vw,84px);line-height:1.15;font-weight:900;margin:22px 0 18px;letter-spacing:.02em}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero .lead{font-size:23px;color:var(--ink2);max-width:30em}
+.motto{margin-top:28px;font-family:var(--serif);font-weight:900;font-size:clamp(28px,3.2vw,38px);color:var(--gold);border-left:6px solid var(--gold);padding-left:18px;line-height:1.4}
+.hero-cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
+.btn{font-family:var(--sans);font-size:20px;font-weight:700;padding:14px 28px;border-radius:999px;text-decoration:none;border:2px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;transition:.2s}
+.btn.solid{background:var(--red);border-color:var(--red);color:#fff}
+.btn:hover{transform:translateY(-2px)}
+.hero-art{position:relative;aspect-ratio:4/3;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.45);background:var(--paper2)}
+.hero-art img{width:100%;height:100%;object-fit:cover}
+.hero-art .tag{position:absolute;left:16px;bottom:16px;background:rgba(22,19,15,.78);color:#f6f0e4;font-family:var(--sans);font-size:20px;padding:6px 16px;border-radius:10px}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:56px;border-top:2px solid var(--ink);border-bottom:1px solid var(--line)}
+.facts div{padding:18px 16px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-family:var(--sans);font-size:20px;color:var(--red);letter-spacing:.08em}
+.facts span{font-size:22px;font-weight:600}
+
+/* sections */
+section{padding:88px 0}
+section.alt{background:var(--paper2)}
+section.dark{background:var(--night);color:#f1e9da}
+section.dark .sub,section.dark p{color:#cdbfa6}
+.head{margin-bottom:44px;max-width:780px}
+.num{font-family:var(--sans);font-size:20px;font-weight:900;color:var(--red);letter-spacing:.18em}
+.head h2{font-size:clamp(36px,4.4vw,54px);line-height:1.25;font-weight:900;margin:8px 0 14px}
+.sub{font-size:22px;color:var(--ink2)}
+
+/* timeline */
+.timeline{display:grid;gap:0;border-left:3px solid var(--ink);margin-left:12px}
+.tl{position:relative;padding:0 0 34px 38px}
+.tl::before{content:"";position:absolute;left:-12px;top:10px;width:21px;height:21px;border-radius:50%;background:var(--paper);border:4px solid var(--red)}
+.tl time{font-family:var(--sans);font-weight:900;font-size:24px;color:var(--red)}
+.tl h3{font-size:26px;margin:2px 0 4px}
+.tl p{color:var(--ink2)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.photo{border-radius:18px;overflow:hidden;box-shadow:0 20px 40px -24px rgba(0,0,0,.4)}
+.photo figcaption{font-size:20px;color:var(--ink2);padding:10px 4px 0;background:none}
+figure{margin:0}
+
+/* cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px 28px}
+.card .ic{font-size:44px;line-height:1}
+.card h3{font-size:27px;margin:14px 0 10px;line-height:1.35}
+.card p{color:var(--ink2)}
+.pill{display:inline-block;font-family:var(--sans);font-size:20px;font-weight:700;background:var(--paper2);border:1px solid var(--line);padding:4px 14px;border-radius:999px;margin:6px 6px 0 0}
+
+/* media placeholders */
+.slot{border:3px dashed var(--line);border-radius:20px;background:var(--card);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;padding:48px 24px;min-height:260px}
+.slot .ic{font-size:56px}
+.slot b{font-family:var(--sans);font-size:24px}
+.slot span{font-size:20px;color:var(--ink2)}
+section.dark .slot{background:#211c16;border-color:#4a4034}
+section.dark .slot span{color:#cdbfa6}
+.video{aspect-ratio:16/9;min-height:0}
+
+/* song */
+.song{display:grid;grid-template-columns:1fr 1.1fr;gap:48px;align-items:start}
+.player{background:linear-gradient(140deg,#2a2119,#16130f);color:#f6f0e4;border-radius:24px;padding:34px;position:sticky;top:96px}
+.player h3{font-size:34px;font-weight:900}
+.player .meta{font-size:20px;color:#cdbfa6;margin:6px 0 22px}
+.player .slot{min-height:150px;padding:28px;background:rgba(255,255,255,.05);border-color:#5a4c3c}
+.player .slot span{color:#cdbfa6}
+.lyrics{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:40px 44px;font-size:23px;line-height:2}
+.lyrics .tagline{display:block;font-family:var(--sans);font-size:20px;font-weight:900;color:var(--red);letter-spacing:.06em;margin:30px 0 4px}
+.lyrics .tagline:first-child{margin-top:0}
+.lyrics .hook{color:var(--red);font-weight:900}
+.lyrics .note{font-size:20px;color:var(--ink2);font-style:normal}
+
+/* prompt boxes */
+.prompt{position:relative;background:var(--night);color:#efe5d2;border-radius:16px;padding:26px 26px 24px;margin-top:18px}
+.prompt h4{font-size:22px;color:#e8b868;margin-bottom:8px}
+.prompt pre{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:20px;line-height:1.7;white-space:pre-wrap;word-break:break-word}
+.copy{position:absolute;top:18px;right:18px;font-family:var(--sans);font-size:20px;font-weight:700;background:#efe5d2;color:#16130f;border:0;border-radius:10px;padding:6px 16px;cursor:pointer}
+.copy.ok{background:#8fbf7a}
+.prompt h4{padding-right:110px}
+
+/* storyboard */
+.sb{display:grid;gap:22px}
+.shot{display:grid;grid-template-columns:150px 1fr;gap:0;background:#211c16;border:1px solid #3b3329;border-radius:20px;overflow:hidden}
+.shot .t{background:#b93a26;color:#fff;font-family:var(--sans);font-weight:900;padding:22px 16px;display:flex;flex-direction:column;gap:4px}
+.shot .t big{font-size:30px}
+.shot .t small{font-size:20px;opacity:.9}
+.shot .b{padding:24px 28px;display:grid;grid-template-columns:1fr 1fr;gap:16px 32px}
+.shot .b div{font-size:20px;color:#e6dac4;line-height:1.75}
+.shot .b label{display:block;font-family:var(--sans);font-size:20px;font-weight:900;color:#e8b868}
+.shot .b .full{grid-column:1/-1}
+.shot .b .vo{font-size:23px;color:#fff;font-weight:600}
+.shot code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:20px;color:#bfd6a8}
+
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 22px}
+.tool b{font-family:var(--sans);font-size:24px;display:block}
+.tool span{font-size:20px;color:var(--ink2)}
+
+.quote{font-size:clamp(34px,4.6vw,60px);font-weight:900;line-height:1.35;text-align:center;font-family:var(--serif)}
+.quote small{display:block;font-size:22px;font-weight:400;margin-top:18px;color:#cdbfa6}
+
+footer{padding:56px 0 64px;border-top:2px solid var(--ink);font-size:20px;color:var(--ink2)}
+footer b{font-family:var(--sans);color:var(--ink);font-size:22px}
+footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
+
+
+/* hero group photo */
+.hero-grid{grid-template-columns:1fr}
+.hero-photo{margin:44px 0 0;position:relative;border-radius:24px;overflow:hidden;background:#fffaf0;padding:14px;border:1px solid var(--line);box-shadow:0 34px 70px -34px rgba(60,35,10,.55)}
+.hero-photo img{display:block;width:100%;height:auto;border-radius:14px}
+.hero-photo figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:center;padding:16px 8px 4px;font-size:20px;color:#5b4d3c}
+.hero-photo figcaption b{font-family:var(--sans);color:#b93a26;font-size:22px}
+.hero-photo .seal{position:absolute;right:40px;top:40px;width:96px;height:96px;border-radius:14px;background:#b93a26;color:#fff;font-family:var(--serif);font-weight:900;font-size:26px;line-height:1.15;display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(6deg);box-shadow:0 8px 20px rgba(0,0,0,.3);opacity:.93}
+.hero-text{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:end}
+.hero-r{padding-bottom:6px}
+.hero-r .motto{margin-top:0}
+/* song player */
+.aplayer{display:grid;grid-template-columns:120px 1fr;gap:16px 20px;align-items:center;background:rgba(255,255,255,.06);border:1px solid #5a4c3c;border-radius:18px;padding:18px}
+.aplayer .cover{width:120px;height:120px;border-radius:12px;object-fit:cover;display:block}
+.ainfo b{display:block;font-family:var(--sans);font-size:26px;color:#f6f0e4}
+.ainfo span{display:block;font-size:20px;color:#cdbfa6;margin:2px 0 12px}
+.bigplay{font-family:var(--sans);font-size:22px;font-weight:900;background:#b93a26;color:#fff;border:0;border-radius:999px;padding:10px 26px;cursor:pointer}
+.bigplay:hover{background:#d24a33}
+.aplayer audio{grid-column:1/-1;width:100%}
+/* suno */
+.suno{border-radius:16px;overflow:hidden;background:#000;border:1px solid #5a4c3c}
+.suno iframe{display:block;width:100%;height:240px;border:0}
+.suno-link{display:inline-block;margin-top:14px;font-family:var(--sans);font-size:20px;font-weight:700;color:#e8b868}
+/* videos */
+.vids{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.vcard{background:#211c16;border:1px solid #3b3329;border-radius:22px;padding:20px}
+.vcard video{display:block;width:100%;aspect-ratio:9/16;max-height:78vh;background:#000;border-radius:14px;object-fit:contain}
+.vcard h3{font-size:28px;margin:18px 4px 6px;color:#f6f0e4}
+.vcard p{font-size:20px;color:#cdbfa6;margin:0 4px}
+.vcard .badge{display:inline-block;font-family:var(--sans);font-size:20px;font-weight:900;color:#16130f;background:#e8b868;border-radius:999px;padding:2px 14px;margin-right:6px}
+/* slide viewer */
+.viewer{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:18px}
+.stage{position:relative;border-radius:14px;overflow:hidden;background:#111;aspect-ratio:1376/768}
+.stage img{display:block;width:100%;height:100%;object-fit:contain}
+.navbtn{position:absolute;top:50%;transform:translateY(-50%);width:64px;height:64px;border-radius:50%;border:0;background:rgba(22,19,15,.72);color:#fff;font-size:30px;cursor:pointer}
+.navbtn.prev{left:14px}.navbtn.next{right:14px}
+.navbtn:hover{background:#b93a26}
+.vbar{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;padding:16px 6px 6px;font-family:var(--sans);font-size:20px}
+.vbar .count{font-weight:900;color:var(--red);font-size:22px}
+.vbar .acts{display:flex;flex-wrap:wrap;gap:12px}
+.vbar button,.vbar a{font-family:var(--sans);font-size:20px;font-weight:700;padding:8px 18px;border-radius:12px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;text-decoration:none}
+.vbar .pn{display:none}
+.vbar a.solid{background:var(--red);border-color:var(--red);color:#fff}
+.thumbs{display:flex;gap:10px;overflow-x:auto;padding:12px 4px 6px}
+.thumbs button{flex:0 0 150px;border:3px solid transparent;border-radius:10px;padding:0;background:none;cursor:pointer;opacity:.65}
+.thumbs button.on{border-color:var(--red);opacity:1}
+.thumbs img{display:block;width:100%;border-radius:7px}
+.madeby{margin-top:28px;padding-top:22px;border-top:1px dashed var(--line);text-align:center;font-family:var(--sans);font-size:22px;font-weight:900;color:var(--red);letter-spacing:.06em}
+
+@media (max-width:900px){
+  .vids{grid-template-columns:1fr}
+  .hero-text{grid-template-columns:1fr;gap:0}
+  .hero-r .motto{margin-top:28px}
+  .stage .navbtn{display:none}
+  .vbar .pn{display:inline-block}
+  .hero-photo .seal{width:72px;height:72px;font-size:20px;right:24px;top:24px}
+  .navbtn{width:52px;height:52px;font-size:24px}
+  .thumbs button{flex-basis:120px}
+  .hero-grid,.two,.song{grid-template-columns:1fr}
+  .cards,.tools{grid-template-columns:1fr 1fr}
+  .facts{grid-template-columns:1fr 1fr}
+  .facts div:nth-child(2){border-right:0}
+  .player{position:static}
+  .shot{grid-template-columns:1fr}
+  .shot .t{flex-direction:row;align-items:baseline;gap:14px;padding:14px 22px}
+  .shot .b{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .player{padding:24px 18px}
+  .aplayer{grid-template-columns:84px 1fr;gap:14px;padding:14px}
+  .aplayer .cover{width:84px;height:84px}
+  .ainfo b{font-size:24px;white-space:nowrap}
+  .ainfo span{margin-bottom:8px}
+  .bigplay{padding:8px 20px}
+  body{font-size:20px}
+  .wrap{padding:0 20px}
+  .cards,.tools,.facts{grid-template-columns:1fr}
+  .facts div{border-right:0;border-bottom:1px solid var(--line)}
+  .lyrics{padding:28px 22px;font-size:21px}
+  section{padding:64px 0}
+  .prompt h4{padding-right:0;margin-top:44px}
+}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">10/17 魔法夜</a>
+  <a href="#story">今晚的故事</a>
+  <a href="#learn">三個收穫</a>
+  <a href="#song">今晚的歌</a>
+  <a href="#video">影片</a>
+  <a href="#slides">簡報</a>
+  <a href="#prompts">提示詞</a>
+</div></nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <div class="hero-l">
+        <span class="kicker">中華網紅協會 × 大樹教育・活動全紀錄</span>
+        <h1>一支手機，<br>寫出一首<em>台北週末夜</em></h1>
+        <p class="lead">2026 年 10 月 17 日，台北仁愛路的一個下午。沒有電腦、不用寫程式，大家只靠「開口說話」，就和 AI 一起做出歌、做出圖、做出網站——最後圍著一鍋頂級海鮮鍋，把這一天煮成滿滿的幸福。</p>
+        </div>
+        <div class="hero-r">
+        <p class="motto">觀念一改變，<br>世界就改變。</p>
+        <div class="hero-cta">
+          <a class="btn solid" href="#song">▶ 聽今晚的歌</a>
+          <a class="btn" href="#video">看活動影片</a>
+        </div>
+        </div>
+      </div>
+    </div>
+    <figure class="hero-photo" id="hero-art">
+      <img src="group_photo_coach_suit_final-mvcba5ow.webp" width="2096" height="1184" alt="10/17 活動全體來賓在立馬吃一鍋仁愛店，比讚大合照">
+      <span class="seal">今天<br>一定<br>成功</span>
+      <figcaption><b>10/17・全體來賓大合照</b><span>立馬吃一鍋 仁愛店・台北</span></figcaption>
+    </figure>
+    <div class="facts">
+      <div><b>日期</b><span>10/17（六）</span></div>
+      <div><b>地點</b><span>立馬吃一鍋 仁愛店</span></div>
+      <div><b>講師</b><span>大樹教練</span></div>
+      <div><b>主辦</b><span>中華網紅協會</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ============ STORY ============ -->
+<section id="story" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <div class="num">01 ／ 今晚的故事</div>
+      <h2>從一聲小提琴，<br>到一鍋黑鑽蜆</h2>
+      <p class="sub">下午三點報到，晚上七點半還捨不得走。這是 10/17 一整天的足跡。</p>
+    </div>
+    <div class="two">
+      <div class="timeline">
+        <div class="tl"><time>15:00</time><h3>來賓報到</h3><p>每個人只帶一支手機，就是今天全部的「設備」。</p></div>
+        <div class="tl"><time>15:30</time><h3>小提琴開場</h3><p>吳尚謙老師的琴聲拉開序幕，整個空間瞬間安靜下來。</p></div>
+        <div class="tl"><time>15:35</time><h3>大樹教練開場</h3><p>第一句話就打破習慣：別再打字了，直接對 AI 說話。</p></div>
+        <div class="tl"><time>15:45</time><h3>理事長致詞</h3><p>中華網紅協會理事長致詞，並介紹今天的場地與有機水產火鍋。</p></div>
+        <div class="tl"><time>16:00</time><h3>零基礎學 AI</h3><p>玩音樂、做圖片、做網站——大家一人一句，當場寫成一首歌。</p></div>
+        <div class="tl"><time>17:30</time><h3>海鮮鍋開動</h3><p>有機黑鑽蜆加米酒、加蒜末，一顆蜆煮出一鍋鮮。</p></div>
+        <div class="tl" style="padding-bottom:0"><time>19:30</time><h3>貴賓室交流</h3><p>想法、名片和笑聲，一路聊到夜深。</p></div>
+      </div>
+      <div style="display:grid;gap:24px">
+        <figure class="photo"><img src="assets/event3.webp" alt="手機裡飛出音樂、圖片與網頁的插畫" loading="lazy"></figure>
+        <figure class="photo"><img src="assets/event1.webp" alt="冰上的有機黑鑽蜆" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEARN ============ -->
+<section id="learn">
+  <div class="wrap">
+    <div class="head">
+      <div class="num">02 ／ 三個收穫</div>
+      <h2>今天帶回家的，<br>不只是一首歌</h2>
+      <p class="sub">22 分鐘的現場分享，濃縮成三個隨時能用的觀念。</p>
+    </div>
+    <div class="cards">
+      <article class="card">
+        <div class="ic">🎙️</div>
+        <h3>用「說」的，<br>取代用「打」的</h3>
+        <p>語言是 AI 最底層的邏輯。開口說，比打字更快、更自然，也更能把心裡真正的想法講完整。AI 是一個永遠有耐心的傾聽者。</p>
+      </article>
+      <article class="card">
+        <div class="ic">🎶</div>
+        <h3>一人一句，<br>集體寫成一首歌</h3>
+        <p>把現場每個人的一句話收集起來——台北週末夜、火鍋香、桃園來的鄰居——交給 AI 整理成歌詞，再一鍵生成音樂。</p>
+      </article>
+      <article class="card">
+        <div class="ic">📚</div>
+        <h3>把經驗說出來，<br>變成傳承的資產</h3>
+        <p>把自己的工作流程與經驗口述錄音，放進 NotebookLM，它只根據你給的資料回答，就成了團隊隨時能請教的專屬導師。</p>
+      </article>
+    </div>
+
+    <div class="head" style="margin:72px 0 28px">
+      <h3 style="font-size:32px">今天用到的工具</h3>
+      <p class="sub">都有免費版，回家就能繼續玩。</p>
+    </div>
+    <div class="tools">
+      <div class="tool"><b>ChatGPT</b><span>語音對話、整理想法、寫歌詞</span></div>
+      <div class="tool"><b>Gemini</b><span>語音輸入、資料查詢與摘要</span></div>
+      <div class="tool"><b>NotebookLM</b><span>錄音整理、打造個人知識庫</span></div>
+      <div class="tool"><b>Suno</b><span>把歌詞變成一首完整的歌</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SONG ============ -->
+<section id="song" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <div class="num">03 ／ 今晚的歌</div>
+      <h2>《觀念一改變》</h2>
+      <p class="sub">歌詞裡的每一句，都來自現場來賓說出口的話。</p>
+    </div>
+    <div class="song">
+      <div class="player">
+        <h3>觀念一改變</h3>
+        <p class="meta">作詞｜10/17 全體來賓 × AI　・　City Pop／約 3 分鐘</p>
+        <div class="aplayer" id="song-slot">
+          <img class="cover" src="assets/song-cover.jpg" alt="《台北的週末夜》封面">
+          <div class="ainfo">
+            <b>台北的週末夜</b>
+            <span>Suno 原創歌曲・3:16</span>
+            <button class="bigplay" id="bigplay" aria-label="播放">▶ 播放</button>
+          </div>
+          <audio id="song-audio" controls preload="none" src="assets/taipei-weekend-night.m4a"></audio>
+        </div>
+        <a class="suno-link" href="https://suno.com/s/xXu4nwegMqw93fSh" target="_blank" rel="noopener">在 Suno 上收聽、按讚 ↗</a>
+        <div class="prompt" style="background:rgba(0,0,0,.35)">
+          <h4>Suno 風格提示詞</h4>
+          <button class="copy" data-target="p-style">複製</button>
+          <pre id="p-style">Mandarin City Pop, upbeat chill pop, 100 BPM, acoustic guitar, warm Rhodes piano, slap bass, light synth, violin intro and violin solo, handclaps, joyful Saturday night party vibe, warm male and female duet, catchy sing-along chorus</pre>
+        </div>
+      </div>
+
+      <div class="lyrics" id="lyrics">
+<span class="tagline">[Intro]　小提琴獨奏</span>
+（Hey——台北的週末夜）
+
+<span class="tagline">[Verse 1]</span>
+星期六的台北　午後三點半<br>
+小提琴一拉　整個屋子都在轉<br>
+不用電腦　也不必寫程式<br>
+一支手機在手　靈感就上線
+
+<span class="tagline">[Pre-Chorus]</span>
+你說一句　我也說一句<br>
+每一句話　AI 都認真在聽<br>
+空氣裡飄著火鍋的香氣<br>
+今天這首歌　我們一起寫進心裡
+
+<span class="tagline">[Chorus]</span>
+<span class="hook">觀念一改變　世界就改變</span><br>
+開口說出來　夢想就出現<br>
+隨遇而安　隨喜開心<br>
+廣結善緣　幸福滿滿一整天<br>
+<span class="hook">觀念一改變　世界就改變</span><br>
+一首歌　一張圖　一個網站<br>
+用聲音點亮　台北的夜晚<br>
+今天一定成功　笑容寫在臉
+
+<span class="tagline">[Verse 2]</span>
+你從桃園來　我在台北等<br>
+原來我們　一直住得那麼近<br>
+像命中注定　從天而降的緣分<br>
+第一次嘗試　就美滿又開心
+
+<span class="tagline">[Pre-Chorus 2]</span>
+黑鑽蜆在鍋裡　輕輕打開<br>
+米酒加蒜末　鮮甜慢慢化開<br>
+吃一口冰淇淋　開一場派對<br>
+這一刻　誰都不想離開
+
+<span class="tagline">[Chorus]</span>
+<span class="hook">觀念一改變　世界就改變</span><br>
+開口說出來　夢想就出現<br>
+隨遇而安　隨喜開心<br>
+廣結善緣　幸福滿滿一整天
+
+<span class="tagline">[Bridge]　節奏放慢</span>
+不花一毛錢　也能夠開始<br>
+不會打字　就大聲說出你的故事<br>
+把走過的路　一句一句說給 AI 聽<br>
+它會替你記得　比誰都仔細
+
+<span class="tagline">[Violin Solo]</span>
+
+<span class="tagline">[Final Chorus]　升 Key、全場合唱</span>
+<span class="hook">觀念一改變　世界就改變</span><br>
+開口說出來　夢想就出現<br>
+一首歌　一張圖　一個網站<br>
+用聲音點亮　台北的夜晚<br>
+<span class="hook">觀念一改變　世界就改變</span><br>
+今天一定成功　笑容寫在臉
+
+<span class="tagline">[Outro]</span>
+大樹教練說　今天一定成功<br>
+中華網紅協會　一起向前衝<br>
+火鍋還在滾　歌還在唱<br>
+台北的週末夜　我們不散場
+<span class="tagline">[End]</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VIDEO ============ -->
+<section id="video" class="dark">
+  <div class="wrap">
+    <div class="head">
+      <div class="num">04 ／ 活動影片</div>
+      <h2>兩支影片，<br>重溫今晚</h2>
+      <p class="sub">一支是今晚的回顧短片，一支是課程重點動畫。都是直式，用手機看最剛好。</p>
+    </div>
+    <div class="vids" id="video-slot">
+      <div class="vcard">
+        <video controls playsinline preload="none" poster="assets/poster-recap-v2.webp" src="1017-_-v3-mvcawl6l-2.mp4"></video>
+        <h3>活動回顧短片</h3>
+        <p><span class="badge">60 秒</span>從小提琴開場到海鮮鍋大合照，一分鐘看完今晚。</p>
+      </div>
+      <div class="vcard">
+        <video controls playsinline preload="none" poster="assets/poster-notebooklm.webp" src="AI-mvcawl6l-3.mp4"></video>
+        <h3>AI 是最好的傾聽者</h3>
+        <p><span class="badge">70 秒</span>NotebookLM 製作的課程重點動畫：三十年的經驗，怎麼用說的整理成知識。</p>
+      </div>
+    </div>
+
+    <div class="head" style="margin:72px 0 28px">
+      <h3 style="font-size:32px">分鏡腳本（優化版）</h3>
+      <p>建議 9:16 直式（Reels／Shorts 用），全長 60 秒、8 個鏡頭；旁白約 220 字，用標準國語、語速每秒約 4 字。</p>
+    </div>
+    <div class="sb">
+      <div class="shot"><div class="t"><big>01</big><small>00:00–00:05</small><small>開場鉤子</small></div><div class="b">
+        <div class="full"><label>旁白</label><span class="vo">「一個週六下午，一支手機，能做出什麼？」</span></div>
+        <div><label>畫面</label>一滴墨落在宣紙上暈開，化成黃昏的台北街景；畫面中央浮現一支手機的剪影。</div>
+        <div><label>字卡／音效</label>「10/17 台北」書法字・墨滴落下聲，接小提琴單音</div>
+        <div class="full"><label>AI 影片提示詞</label><code>A single drop of black ink falls onto textured rice paper and blooms into a Taipei city skyline at dusk, Japanese realistic sumi-e style, soft warm light, slow camera push-in, vertical 9:16</code></div>
+      </div></div>
+
+      <div class="shot"><div class="t"><big>02</big><small>00:05–00:12</small><small>小提琴開場</small></div><div class="b">
+        <div class="full"><label>旁白</label><span class="vo">「小提琴一響，零基礎 AI 課，正式開場。」</span></div>
+        <div><label>畫面</label>【現場實拍】吳尚謙老師拉琴特寫，琴弓的軌跡化為流動的墨線。</div>
+        <div><label>字卡／音效</label>「小提琴｜吳尚謙」・現場琴聲收音</div>
+      </div></div>
+
+      <div class="shot"><div class="t"><big>03</big><small>00:12–00:21</small><small>核心觀念</small></div><div class="b">
+        <div class="full"><label>旁白</label><span class="vo">「不用打字，直接用說的。語言，就是 AI 最底層的邏輯。」</span></div>
+        <div><label>畫面</label>【現場實拍】大樹教練講課；切來賓對著手機說話，聲波化成金色墨線飛出螢幕。</div>
+        <div><label>字卡／音效</label>「別打字，用說的」・配樂轉入輕快吉他</div>
+        <div class="full"><label>AI 影片提示詞</label><code>Sound waves rise from a smartphone held in a hand and turn into flowing golden ink strokes across rice paper, sumi-e style mixed with soft light particles, warm vermilion and gold palette, vertical 9:16</code></div>
+      </div></div>
+
+      <div class="shot"><div class="t"><big>04</big><small>00:21–00:31</small><small>一人一句寫歌</small></div><div class="b">
+        <div class="full"><label>旁白</label><span class="vo">「大家一人一句，十分鐘，寫成一首只屬於今晚的歌。」</span></div>
+        <div><label>畫面</label>【現場實拍】快剪 4–5 位來賓說出一句話，每句話化成書法字飛進一張大宣紙。</div>
+        <div><label>字卡／音效</label>來賓的原句當字幕・《觀念一改變》前奏切入</div>
+      </div></div>
+
+      <div class="shot"><div class="t"><big>05</big><small>00:31–00:38</small><small>作品誕生</small></div><div class="b">
+        <div class="full"><label>旁白</label><span class="vo">「想到的畫面當場生成，網頁當場上線。」</span></div>
+        <div><label>畫面</label>手機螢幕錄影：Suno 波形跳動 → AI 圖片出現 → 網頁打開；來賓驚喜的表情。</div>
+        <div><label>字卡／音效</label>「玩音樂・做圖片・做網站」・輕快鼓點加入</div>
+      </div></div>
+
+      <div class="shot"><div class="t"><big>06</big><small>00:38–00:48</small><small>海鮮鍋之夜</small></div><div class="b">
+        <div class="full"><label>旁白</label><span class="vo">「課後一鍋頂級海鮮鍋，把一整天的收穫，煮成滿滿的幸福。」</span></div>
+        <div><label>畫面</label>【現場實拍】黑鑽蜆在湯裡一顆顆打開，蒸氣化成水墨雲；大家舉杯大笑。</div>
+        <div><label>字卡／音效</label>「有機黑鑽蜆・一顆蜆煮出一鍋鮮」・湯滾聲＋歡笑聲</div>
+        <div class="full"><label>AI 影片提示詞</label><code>Close-up of a steaming golden hot pot, black clams slowly opening in the broth, the rising steam transforms into drifting ink-wash clouds, cozy restaurant warm light, cinematic shallow depth of field, vertical 9:16</code></div>
+      </div></div>
+
+      <div class="shot"><div class="t"><big>07</big><small>00:48–00:55</small><small>金句</small></div><div class="b">
+        <div class="full"><label>旁白</label><span class="vo">「觀念一改變，世界就改變。」</span></div>
+        <div><label>畫面</label>【現場實拍】全體大合照定格，朱紅印章「今天一定成功」蓋下。</div>
+        <div><label>字卡／音效</label>副歌最高點・印章落下的「咚」一聲</div>
+      </div></div>
+
+      <div class="shot"><div class="t"><big>08</big><small>00:55–01:00</small><small>結尾</small></div><div class="b">
+        <div class="full"><label>旁白</label><span class="vo">「今晚的一切，都在這裡。」</span></div>
+        <div><label>畫面</label>本網頁的網址／QR Code，下方「中華網紅協會 × 大樹教育」。</div>
+        <div><label>字卡／音效</label>歌曲尾音落定</div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SLIDES ============ -->
+<section id="slides">
+  <div class="wrap">
+    <div class="head">
+      <div class="num">05 ／ 課程簡報</div>
+      <h2>如何與 AI 溝通：<br>傾聽的心法</h2>
+      <p class="sub">日式寫實水墨風格。從現代人缺少傾聽的痛點，到語音輸入的優勢，再到用 NotebookLM 沉澱經驗。</p>
+    </div>
+    <div class="viewer" id="slides-slot">
+      <div class="stage">
+        <img id="slide-img" src="assets/slides/s01.webp" alt="課程簡報第 1 頁">
+        <button class="navbtn prev" id="sl-prev" aria-label="上一頁">‹</button>
+        <button class="navbtn next" id="sl-next" aria-label="下一頁">›</button>
+      </div>
+      <div class="vbar">
+        <span class="count" id="sl-count">第 1 ／ 15 頁</span>
+        <span class="acts"><button class="pn" id="sl-prev2" aria-label="上一頁">‹ 上一頁</button><button class="pn" id="sl-next2" aria-label="下一頁">下一頁 ›</button><button id="sl-full">⛶ 全螢幕</button><a class="solid" href="AI_-_-2-mvcawl6l.pdf" target="_blank" rel="noopener">下載 PDF</a></span>
+      </div>
+      <div class="thumbs" id="sl-thumbs"><button data-i="0" aria-label="第 1 頁"><img src="assets/slides/s01.webp" alt="" loading="lazy"></button><button data-i="1" aria-label="第 2 頁"><img src="assets/slides/s02.webp" alt="" loading="lazy"></button><button data-i="2" aria-label="第 3 頁"><img src="assets/slides/s03.webp" alt="" loading="lazy"></button><button data-i="3" aria-label="第 4 頁"><img src="assets/slides/s04.webp" alt="" loading="lazy"></button><button data-i="4" aria-label="第 5 頁"><img src="assets/slides/s05.webp" alt="" loading="lazy"></button><button data-i="5" aria-label="第 6 頁"><img src="assets/slides/s06.webp" alt="" loading="lazy"></button><button data-i="6" aria-label="第 7 頁"><img src="assets/slides/s07.webp" alt="" loading="lazy"></button><button data-i="7" aria-label="第 8 頁"><img src="assets/slides/s08.webp" alt="" loading="lazy"></button><button data-i="8" aria-label="第 9 頁"><img src="assets/slides/s09.webp" alt="" loading="lazy"></button><button data-i="9" aria-label="第 10 頁"><img src="assets/slides/s10.webp" alt="" loading="lazy"></button><button data-i="10" aria-label="第 11 頁"><img src="assets/slides/s11.webp" alt="" loading="lazy"></button><button data-i="11" aria-label="第 12 頁"><img src="assets/slides/s12.webp" alt="" loading="lazy"></button><button data-i="12" aria-label="第 13 頁"><img src="assets/slides/s13.webp" alt="" loading="lazy"></button><button data-i="13" aria-label="第 14 頁"><img src="assets/slides/s14.webp" alt="" loading="lazy"></button><button data-i="14" aria-label="第 15 頁"><img src="assets/slides/s15.webp" alt="" loading="lazy"></button></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROMPTS ============ -->
+<section id="prompts" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <div class="num">06 ／ 提示詞庫</div>
+      <h2>帶回家，<br>自己也做一次</h2>
+      <p class="sub">今天用到的提示詞全部公開，按「複製」就能貼到 AI 工具裡用。</p>
+    </div>
+
+    <div class="prompt">
+      <h4>① 把一人一句變成歌詞（貼給 ChatGPT／Gemini）</h4>
+      <button class="copy" data-target="p1">複製</button>
+      <pre id="p1">你是專業華語流行歌作詞人。以下是今天活動現場每個人說的一句話，請把它們寫成一首完整的中文歌詞：
+- 結構：[Intro] [Verse 1] [Pre-Chorus] [Chorus] [Verse 2] [Bridge] [Final Chorus] [Outro]
+- 副歌要好記、可以全場合唱，重複核心句：「＿＿＿＿」
+- 每段 4 行、句尾押韻，保留大家原本說的話的味道
+- 輸出時保留段落標籤，方便直接貼到 Suno
+
+現場句子：
+（把大家說的話貼在這裡）</pre>
+    </div>
+
+    <div class="prompt">
+      <h4>② Suno 音樂風格（Style of Music 欄位）</h4>
+      <button class="copy" data-target="p2">複製</button>
+      <pre id="p2">Mandarin City Pop, upbeat chill pop, 100 BPM, acoustic guitar, warm Rhodes piano, slap bass, light synth, violin intro and violin solo, handclaps, joyful Saturday night party vibe, warm male and female duet, catchy sing-along chorus</pre>
+    </div>
+
+    <div class="prompt">
+      <h4>③ 用語音整理你的想法（對 AI 開口說）</h4>
+      <button class="copy" data-target="p3">複製</button>
+      <pre id="p3">我接下來會用說的，把腦中的想法一次講完，可能有點亂。請你先完整聽完，不要打斷；然後幫我：
+1. 整理成三個重點
+2. 指出我還沒想清楚的地方
+3. 問我一個最關鍵的問題，幫我想得更深</pre>
+    </div>
+
+    <div class="prompt">
+      <h4>④ 把經驗變成知識庫（放進 NotebookLM 後提問）</h4>
+      <button class="copy" data-target="p4">複製</button>
+      <pre id="p4">請只根據我上傳的錄音與資料回答，不要自行補充外部資訊。
+把我口述的工作流程整理成一份新人也看得懂的 SOP：
+- 每個步驟要做什麼、為什麼這樣做
+- 最常犯的錯誤與提醒
+- 資料中沒有提到的地方，請直接標註「資料未提及」</pre>
+    </div>
+
+    <div class="prompt">
+      <h4>⑤ 活動主視覺圖片（16:9）</h4>
+      <button class="copy" data-target="p5">複製</button>
+      <pre id="p5">A warm joyful evening in a cozy Taipei hot pot restaurant, a group of smiling people of all ages holding smartphones, musical notes, images and web pages floating up from the phone screens as flowing ink-wash strokes, a steaming golden hot pot with black clams on the table, Japanese realistic sumi-e style blended with soft cinematic light, vermilion and gold accents on cream rice paper texture, 16:9</pre>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUOTE ============ -->
+<section class="dark">
+  <div class="wrap">
+    <p class="quote">觀念一改變，<br>世界就改變。<small>謝謝 10/17 每一位來到現場的你。我們下一場見。</small></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap row">
+    <div><b>中華網紅協會 × 大樹教育顧問有限公司</b><br>協辦｜立馬樂福團隊　・　場地｜立馬吃一鍋 仁愛店</div>
+    <div><a href="https://event.bymyway.com/curated/ema1017/">活動原始報名頁</a><br>© 2026 中華網紅協會零基礎學 AI 課</div>
+  </div>
+  <div class="wrap"><p class="madeby">本網頁是 TAVA AI 製作</p></div>
+</footer>
+
+<script>
+document.querySelectorAll('.copy').forEach(b=>b.addEventListener('click',async()=>{
+  const t=document.getElementById(b.dataset.target).innerText;
+  try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
+  b.textContent='已複製 ✓';b.classList.add('ok');setTimeout(()=>{b.textContent='複製';b.classList.remove('ok')},1800);
+}));
+(function(){
+  const N=15,img=document.getElementById('slide-img'),cnt=document.getElementById('sl-count'),tb=[...document.querySelectorAll('#sl-thumbs button')],box=document.getElementById('sl-thumbs');let i=0;
+  function go(n){i=(n+N)%N;img.src='assets/slides/s'+String(i+1).padStart(2,'0')+'.jpg';img.alt='課程簡報第 '+(i+1)+' 頁';cnt.textContent='第 '+(i+1)+' ／ '+N+' 頁';tb.forEach((b,k)=>b.classList.toggle('on',k===i));box.scrollTo({left:tb[i].offsetLeft-box.clientWidth/2+tb[i].clientWidth/2,behavior:'smooth'});}
+  document.getElementById('sl-prev').onclick=()=>go(i-1);
+  document.getElementById('sl-next').onclick=()=>go(i+1);
+  document.getElementById('sl-prev2').onclick=()=>go(i-1);
+  document.getElementById('sl-next2').onclick=()=>go(i+1);
+  tb.forEach(b=>b.onclick=()=>go(+b.dataset.i));
+  document.getElementById('sl-full').onclick=()=>{const st=document.querySelector('.stage');const f=st.requestFullscreen||st.webkitRequestFullscreen;if(f)f.call(st);else window.open(img.src)};
+  document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(i+1);if(e.key==='ArrowLeft')go(i-1)});
+  let x0=null;img.addEventListener('touchstart',e=>x0=e.touches[0].clientX,{passive:true});
+  img.addEventListener('touchend',e=>{if(x0===null)return;const d=e.changedTouches[0].clientX-x0;if(Math.abs(d)>40)go(d<0?i+1:i-1);x0=null});
+  tb[0].classList.add('on');
+})();
+const media=[...document.querySelectorAll('video,audio')];
+media.forEach(v=>v.addEventListener('play',()=>media.forEach(o=>{if(o!==v)o.pause()})));
+(function(){const a=document.getElementById('song-audio'),b=document.getElementById('bigplay');
+  b.onclick=()=>{if(a.paused)a.play();else a.pause()};
+  a.addEventListener('play',()=>{b.textContent='❚❚ 暫停';b.setAttribute('aria-label','暫停')});
+  a.addEventListener('pause',()=>{b.textContent='▶ 播放';b.setAttribute('aria-label','播放')});})();
+</script>
+</body>
+</html>
