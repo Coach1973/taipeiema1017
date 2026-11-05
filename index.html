@@ -168,6 +168,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
 .bigplay{font-family:var(--sans);font-size:22px;font-weight:900;background:#b93a26;color:#fff;border:0;border-radius:999px;padding:10px 26px;cursor:pointer}
 .bigplay:hover{background:#d24a33}
 .aplayer audio{grid-column:1/-1;width:100%}
+.aplayer.nocover{grid-template-columns:1fr}
 /* suno */
 .suno{border-radius:16px;overflow:hidden;background:#000;border:1px solid #5a4c3c}
 .suno iframe{display:block;width:100%;height:240px;border:0}
@@ -241,6 +242,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
   <a href="#learn">三個收穫</a>
   <a href="#song">今晚的歌</a>
   <a href="#video">影片</a>
+  <a href="#podcast">收聽 Podcast</a>
   <a href="#slides">簡報</a>
   <a href="#prompts">提示詞</a>
 </div></nav>
@@ -592,11 +594,30 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
   </div>
 </section>
 
+<!-- ============ PODCAST ============ -->
+<section id="podcast" class="alt">
+  <div class="wrap">
+    <div class="head">
+      <div class="num">05 ／ 收聽 Podcast</div>
+      <h2>用聽的，<br>再回味一次</h2>
+      <p class="sub">開車、散步、通勤都能聽，也可以下載帶走。</p>
+    </div>
+    <div class="player" style="position:static;max-width:760px">
+      <h3>今晚的 Podcast</h3>
+      <p class="meta">約 14 分鐘</p>
+      <div class="aplayer nocover">
+        <audio id="podcast-audio" controls preload="metadata" src="assets/podcast-1017.m4a"></audio>
+      </div>
+      <a class="btn solid" style="display:inline-block;margin-top:22px" href="assets/podcast-1017.m4a" download="taipei-1017-podcast.m4a">⬇ 下載 Podcast（6.9 MB）</a>
+    </div>
+  </div>
+</section>
+
 <!-- ============ SLIDES ============ -->
 <section id="slides">
   <div class="wrap">
     <div class="head">
-      <div class="num">05 ／ 課程簡報</div>
+      <div class="num">06 ／ 課程簡報</div>
       <h2>如何與 AI 溝通：<br>傾聽的心法</h2>
       <p class="sub">日式寫實水墨風格。從現代人缺少傾聽的痛點，到語音輸入的優勢，再到用 NotebookLM 沉澱經驗。</p>
     </div>
@@ -619,7 +640,7 @@ footer .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px}
 <section id="prompts" class="alt">
   <div class="wrap">
     <div class="head">
-      <div class="num">06 ／ 提示詞庫</div>
+      <div class="num">07 ／ 提示詞庫</div>
       <h2>帶回家，<br>自己也做一次</h2>
       <p class="sub">今天用到的提示詞全部公開，按「複製」就能貼到 AI 工具裡用。</p>
     </div>
